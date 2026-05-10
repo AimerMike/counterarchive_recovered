@@ -1,0 +1,387 @@
+import Link from 'next/link'
+import { ArrowRight, FileText, Zap, Link2, Download, Shield, Database, Eye, Search } from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import { SiteNav } from '@/components/site-nav'
+
+export default function LandingPage() {
+  return (
+    <div className="min-h-screen bg-background">
+      <SiteNav />
+      
+      {/* Hero Section */}
+      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <div className="border border-accent p-1 inline-block mb-8">
+            <span className="text-accent font-mono text-xs px-2 py-1">HACKATHON DEMO v0.1</span>
+          </div>
+          
+          <h1 className="font-mono text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-foreground mb-4 text-balance">
+            Counter-Archive
+          </h1>
+          
+          <p className="text-lg sm:text-xl text-foreground max-w-3xl mb-6 leading-relaxed font-medium">
+            A chain-backed database of woman-harming structures, built as a counter-narrative inspiration engine for women creators.
+          </p>
+          
+          <div className="border-l-2 border-accent pl-6 mb-8 space-y-4">
+            <p className="text-base text-foreground font-mono">
+              This is not a victim archive.
+            </p>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              It is a database of patriarchal damage patterns, stolen value, pioneer suppression, historical erasure, and counterattack entry points. It helps women creators turn woman-harming structures into searchable, remixable, tamper-evident creative material.
+            </p>
+          </div>
+          
+          <div className="flex flex-wrap gap-3 mb-8">
+            <Button asChild size="lg" className="font-mono">
+              <Link href="/submit">
+                <FileText className="mr-2 h-4 w-4" />
+                Submit Raw Source
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="font-mono border-accent text-accent hover:bg-accent hover:text-accent-foreground">
+              <Link href="/archive">
+                <Search className="mr-2 h-4 w-4" />
+                Run Structure Detector
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="font-mono border-accent text-accent hover:bg-accent hover:text-accent-foreground">
+              <Link href="/generator">
+                <Zap className="mr-2 h-4 w-4" />
+                Generate Counter-Narrative
+              </Link>
+            </Button>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild variant="outline" size="lg" className="font-mono">
+              <Link href="/logs">
+                <Link2 className="mr-2 h-4 w-4" />
+                View Chain Log
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="font-mono">
+              <Link href="/export">
+                <Download className="mr-2 h-4 w-4" />
+                Export Creative JSON
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Core Message */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-card border-y border-border">
+        <div className="mx-auto max-w-5xl">
+          <div className="mb-8">
+            <h2 className="font-mono text-2xl font-bold text-foreground mb-6">Core Message</h2>
+            <p className="text-xl text-foreground font-medium mb-4">
+              Women are not naturally weak.
+            </p>
+            <p className="text-muted-foreground leading-relaxed max-w-3xl">
+              Many so-called natural differences are manufactured after women prove value, after institutions block access, erase history, steal credit, and rename extraction as tradition.
+            </p>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2 pt-8 border-t border-border">
+            <div className="space-y-4">
+              <h3 className="font-mono text-lg font-bold text-foreground">What We Document</h3>
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <span className="text-accent mt-1">*</span>
+                  Patriarchal lie structures
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-accent mt-1">*</span>
+                  Pioneer suppression patterns
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-accent mt-1">*</span>
+                  Credit theft and value extraction
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-accent mt-1">*</span>
+                  Historical erasure mechanisms
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-accent mt-1">*</span>
+                  Female counterattack entry points
+                </li>
+              </ul>
+            </div>
+            <div className="space-y-4 border-l border-border pl-8">
+              <h3 className="font-mono text-lg font-bold text-foreground">Raw Source Rule</h3>
+              <p className="text-muted-foreground leading-relaxed text-sm">
+                The system stores raw_source_text unchanged. All safer demo copy, pitch copy, moderation notes, and generated writing outputs are stored as derived layers.
+              </p>
+              <p className="text-sm text-accent font-mono border border-accent p-2 inline-block">
+                raw_source_text is NEVER overwritten
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* What We Archive */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="font-mono text-3xl font-bold text-foreground mb-12">What We Archive</h2>
+          
+          <div className="grid gap-6 md:grid-cols-3">
+            <ArchiveCard
+              title="Stolen Inventions"
+              description="Patents filed without the inventor. Credit reassigned to managers. Contributions labeled 'supportive.'"
+              tag="credit_theft"
+            />
+            <ArchiveCard
+              title="Erased Pioneers"
+              description="First proposals rejected, then adopted when presented by men. PhDs retired as 'assistants.'"
+              tag="erased_pioneer"
+            />
+            <ArchiveCard
+              title="Manufactured Lies"
+              description="'Natural differences' created after women proved value. History rewritten in real time."
+              tag="historical_revision"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Pioneer Principle */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card border-y border-border">
+        <div className="mx-auto max-w-5xl">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="h-10 w-10 border border-accent flex items-center justify-center">
+              <Eye className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="font-mono text-3xl font-bold text-foreground">Pioneer Principle</h2>
+          </div>
+          
+          <div className="grid gap-8 md:grid-cols-2">
+            <div className="space-y-4">
+              <p className="text-muted-foreground leading-relaxed">
+                When a woman pioneers something, the system tracks: her original contribution, the erasure method used, who received credit instead, and the timeline of theft.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                This is not about victimhood. It&apos;s about evidence collection.
+              </p>
+            </div>
+            <div className="border border-border p-6 space-y-3 font-mono text-sm">
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">pioneer_name:</span>
+                <span className="text-foreground">[Documented]</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">original_contribution:</span>
+                <span className="text-foreground">[Preserved]</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">erasure_method:</span>
+                <span className="text-accent">[Analyzed]</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">male_credit_recipient:</span>
+                <span className="text-foreground">[Identified]</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Parasite-Host Structure */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="h-10 w-10 border border-accent flex items-center justify-center">
+              <Database className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="font-mono text-3xl font-bold text-foreground">Parasite-Host Structure</h2>
+          </div>
+          
+          <p className="text-muted-foreground leading-relaxed mb-8 max-w-3xl">
+            An institutional metaphor for value extraction. The host (woman creator) provides value. The parasite (institution/individual) extracts it. The mechanism is documented. The cover story is recorded.
+          </p>
+          
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+            <MetricBox label="Host Entity" value="Creator" />
+            <MetricBox label="Parasite Entity" value="Institution" />
+            <MetricBox label="Value Extracted" value="Credit, IP, Career" />
+            <MetricBox label="Mechanism" value="Hierarchical" />
+          </div>
+        </div>
+      </section>
+
+      {/* Tag Generator Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card border-y border-border">
+        <div className="mx-auto max-w-5xl">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="h-10 w-10 border border-accent flex items-center justify-center">
+              <Zap className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="font-mono text-3xl font-bold text-foreground">Tag-Based Counter-Narrative Generator</h2>
+          </div>
+          
+          <p className="text-muted-foreground leading-relaxed mb-8 max-w-3xl">
+            Combine tags from the archive to generate counter-narrative frameworks. Select lie types, domains, mechanisms, and output formats.
+          </p>
+          
+          <div className="flex flex-wrap gap-2 mb-8">
+            {['stolen_invention', 'technology', 'credit_theft', 'documentary'].map((tag) => (
+              <span
+                key={tag}
+                className="px-3 py-1 border border-border font-mono text-xs text-muted-foreground hover:border-accent hover:text-accent transition-colors cursor-pointer"
+              >
+                {tag}
+              </span>
+            ))}
+            <span className="px-3 py-1 border border-accent font-mono text-xs text-accent">
+              + more tags
+            </span>
+          </div>
+          
+          <Button asChild className="font-mono">
+            <Link href="/generator">
+              Open Generator
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </Button>
+        </div>
+      </section>
+
+      {/* Built for All Media */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="font-mono text-3xl font-bold text-foreground mb-4">Built for All Media</h2>
+          <p className="text-muted-foreground leading-relaxed mb-8 max-w-3xl">
+            Counter-Archive serves women creators across all formats. The counter-narrative engine generates concepts for:
+          </p>
+          
+          <div className="grid gap-3 md:grid-cols-4 lg:grid-cols-6">
+            {[
+              'Fiction',
+              'Crime Writing',
+              'Video Essays',
+              'Blogs',
+              'Podcasts',
+              'Comics',
+              'Painting',
+              'Games',
+              'Interactive Fiction',
+              'Screenwriting',
+              'Documentary',
+              'Journalism'
+            ].map((medium) => (
+              <div
+                key={medium}
+                className="border border-border p-3 text-center font-mono text-xs text-muted-foreground hover:border-accent hover:text-accent transition-colors"
+              >
+                {medium}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why On-Chain */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card border-y border-border">
+        <div className="mx-auto max-w-5xl">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="h-10 w-10 border border-accent flex items-center justify-center">
+              <Shield className="h-5 w-5 text-accent" />
+            </div>
+            <h2 className="font-mono text-3xl font-bold text-foreground">Why On-Chain</h2>
+          </div>
+          
+          <div className="grid gap-8 md:grid-cols-3">
+            <div className="space-y-3">
+              <h3 className="font-mono font-bold text-foreground">Anti-Gaslighting</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Every submission is hashed. Every analysis is logged. The chain proves what was said and when.
+              </p>
+            </div>
+            <div className="space-y-3">
+              <h3 className="font-mono font-bold text-foreground">Raw Source Protected</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Derived layers (demo copy, pitch copy, analysis) never overwrite the original. The raw voice is preserved.
+              </p>
+            </div>
+            <div className="space-y-3">
+              <h3 className="font-mono font-bold text-foreground">Decentralized Truth</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                No single authority can rewrite the archive. The system resists institutional capture.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Demo CTA */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-card border-t border-border">
+        <div className="mx-auto max-w-5xl text-center">
+          <h2 className="font-mono text-3xl font-bold text-foreground mb-6">Explore the Demo</h2>
+          <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
+            This is a hackathon prototype. Submit sources, explore the archive, generate counter-narratives, and view the chain logs.
+          </p>
+          
+          <div className="flex flex-wrap justify-center gap-4">
+            <Button asChild size="lg" className="font-mono">
+              <Link href="/submit">
+                <FileText className="mr-2 h-4 w-4" />
+                Submit Source
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="font-mono">
+              <Link href="/archive">
+                <Database className="mr-2 h-4 w-4" />
+                View Archive
+              </Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="font-mono">
+              <Link href="/export">
+                <Download className="mr-2 h-4 w-4" />
+                Download Creative JSON
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="py-8 px-4 sm:px-6 lg:px-8 border-t border-border">
+        <div className="mx-auto max-w-5xl flex flex-col sm:flex-row justify-between items-center gap-4">
+          <div className="font-mono text-xs text-muted-foreground">
+            COUNTER-ARCHIVE DEMO v0.1 | Hackathon Build
+          </div>
+          <div className="font-mono text-xs text-muted-foreground">
+            raw_source_text is NEVER modified
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
+
+function ArchiveCard({ title, description, tag }: { title: string; description: string; tag: string }) {
+  return (
+    <div className="border border-border p-6 hover:border-accent transition-colors group">
+      <div className="flex items-center gap-2 mb-4">
+        <span className="px-2 py-0.5 border border-accent font-mono text-xs text-accent">
+          {tag}
+        </span>
+      </div>
+      <h3 className="font-mono font-bold text-foreground mb-2 group-hover:text-accent transition-colors">
+        {title}
+      </h3>
+      <p className="text-muted-foreground text-sm leading-relaxed">
+        {description}
+      </p>
+    </div>
+  )
+}
+
+function MetricBox({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="border border-border p-4 text-center">
+      <div className="font-mono text-xs text-muted-foreground mb-1">{label}</div>
+      <div className="font-mono text-sm font-bold text-foreground">{value}</div>
+    </div>
+  )
+}

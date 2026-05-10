@@ -1,0 +1,106 @@
+'use client'
+
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import { cn } from '@/lib/utils'
+import { FileText, Archive, Zap, Link2, Menu, X, Download } from 'lucide-react'
+import { useState } from 'react'
+import { translate } from '@/lib/i18n'
+import { useLocaleState } from '@/components/app-providers'
+import { LanguageToggle } from '@/components/language-toggle'
+import { RoleSwitcher } from '@/components/role-switcher'
+
+const NAV_DEF = [
+  { href: '/submit', key: 'navSubmit' as const, icon: FileText },
+  { href: '/archive', key: 'navArchive' as const, icon: Archive },
+  { href: '/generator', key: 'navGenerator' as const, icon: Zap },
+  { href: '/logs', key: 'navLogs' as const, icon: Link2 },
+  { href: '/export', key: 'navExport' as const, icon: Download },
+]
+
+export function SiteNav() {
+  const pathname = usePathname()
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const { locale } = useLocaleState()
+
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex h-16 items-center justify-between gap-3">
+          <Link href="/" className="flex items-center gap-2 group shrink-0">
+            <div className="h-8 w-8 border border-accent flex items-center justify-center">
+              <span className="text-accent font-mono text-xs font-bold">CA</span>
+            </div>
+            <span className="font-mono text-sm font-bold tracking-tight text-foreground group-hover:text-accent transition-colors">
+              COUNTER-ARCHIVE
+            </span>
+          </Link>
+
+          <div className="hidden md:flex items-center gap-3 shrink-0">
+            <LanguageToggle />
+            <RoleSwitcher />
+          </div>
+
+          <nav className="hidden md:flex items-center gap-1 flex-wrap justify-end">
+            {NAV_DEF.map((item) => {
+              const Icon = item.icon
+              const isActive = pathname === item.href
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={cn(
+                    'flex items-center gap-2 px-3 py-2 text-sm font-mono transition-colors',
+                    isActive ? 'text-accent' : 'text-muted-foreground hover:text-foreground'
+                  )}
+                >
+                  <Icon className="h-4 w-4" />
+                  {translate(locale, item.key)}
+                </Link>
+              )
+            })}
+          </nav>
+
+          <button
+            className="md:hidden p-2 text-muted-foreground hover:text-foreground shrink-0"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label="Toggle menu"
+          >
+            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
+      </div>
+
+      {mobileMenuOpen && (
+        <div className="md:hidden border-t border-border bg-background px-4 py-3 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <LanguageToggle />
+            <RoleSwitcher className="items-end" />
+          </div>
+          <nav className="flex flex-col gap-2">
+            {NAV_DEF.map((item) => {
+              const Icon = item.icon
+              const isActive = pathname === item.href
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={cn(
+                    'flex items-center gap-3 px-3 py-3 text-sm font-mono transition-colors border',
+                    isActive
+                      ? 'text-accent border-accent'
+                      : 'text-muted-foreground border-transparent hover:text-foreground hover:border-border'
+                  )}
+                >
+                  <Icon className="h-4 w-4" />
+                  {translate(locale, item.key)}
+                </Link>
+              )
+            })}
+          </nav>
+        </div>
+      )}
+    </header>
+  )
+}

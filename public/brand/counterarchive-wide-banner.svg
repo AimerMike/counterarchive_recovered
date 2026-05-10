@@ -1,0 +1,19 @@
+<svg width="1600" height="720" viewBox="0 0 1600 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="720" fill="#05030A"/>
+  <path d="M0 520H1600V720H0V520Z" fill="#10061F"/>
+  <path d="M120 110H1480V610H120V110Z" stroke="#7C3AED" stroke-width="3"/>
+  <path d="M180 176H666V544H180V176Z" fill="#090512" stroke="#A855F7" stroke-width="2"/>
+  <path d="M222 224H580M222 284H526M222 344H604M222 404H488" stroke="#E9D5FF" stroke-width="14"/>
+  <path d="M760 176H1316L1412 272V544H760V176Z" fill="#0B0716" stroke="#22D3EE" stroke-width="2"/>
+  <path d="M1316 176V272H1412" stroke="#22D3EE" stroke-width="2"/>
+  <path d="M824 260H1128M824 320H1216M824 380H1088" stroke="#8B5CF6" stroke-width="16"/>
+  <path d="M824 454H1170" stroke="#22D3EE" stroke-width="5" stroke-dasharray="16 18"/>
+  <path d="M630 360L746 360" stroke="#F0ABFC" stroke-width="5"/>
+  <path d="M704 316L748 360L704 404" stroke="#F0ABFC" stroke-width="5"/>
+  <path d="M670 360C670 424 618 476 554 476C490 476 438 424 438 360C438 296 490 244 554 244C618 244 670 296 670 360Z" stroke="#22D3EE" stroke-width="4"/>
+  <path d="M554 286L610 360L554 434L498 360L554 286Z" fill="#6D28D9" stroke="#F0ABFC" stroke-width="3"/>
+  <path d="M1018 114L1088 40L1158 114L1088 188L1018 114Z" fill="#111827" stroke="#C084FC" stroke-width="4"/>
+  <path d="M1088 72V156M1046 114H1130" stroke="#22D3EE" stroke-width="6"/>
+  <text x="180" y="92" fill="#F5F3FF" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="900">CounterArchive Sol</text>
+  <text x="182" y="650" fill="#C4B5FD" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Encrypted memory · proof hashes · semantic weapons for women creators</text>
+</svg>

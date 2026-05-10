@@ -1,0 +1,98 @@
+"use client"
+
+import Link from "next/link"
+import { usePathname } from "next/navigation"
+import { useEffect, useState } from "react"
+import type { Locale } from "@/lib/archive-taxonomy"
+
+const navItems = [
+  { href: "/", en: "Home", zh: "主页" },
+  { href: "/landing", en: "Landing", zh: "演示页" },
+  { href: "/submit", en: "Submit", zh: "提交" },
+  { href: "/archive", en: "Archive", zh: "档案" },
+  { href: "/generator", en: "Generator", zh: "生成器" },
+  { href: "/logs", en: "Chain Logs", zh: "链上日志" },
+  { href: "/export", en: "Export", zh: "导出" },
+]
+
+const roles = [
+  { id: "public_viewer", en: "Public Viewer", zh: "公开浏览者" },
+  { id: "wallet_user", en: "Wallet User", zh: "钱包用户" },
+  { id: "creator", en: "Creator", zh: "创作者" },
+  { id: "member_creator", en: "Member Creator", zh: "会员创作者" },
+  { id: "maintainer", en: "Maintainer", zh: "维护者" },
+  { id: "admin", en: "Admin", zh: "管理员" },
+]
+
+export function SiteNav() {
+  const pathname = usePathname()
+  const [locale, setLocale] = useState<Locale>("zh")
+  const [role, setRole] = useState("maintainer")
+
+  useEffect(() => {
+    const savedLocale = window.localStorage.getItem("counterarchive_locale") as Locale | null
+    const savedRole = window.localStorage.getItem("counterarchive_role")
+    if (savedLocale === "en" || savedLocale === "zh") setLocale(savedLocale)
+    if (savedRole) setRole(savedRole)
+  }, [])
+
+  function updateLocale(next: Locale) {
+    setLocale(next)
+    window.localStorage.setItem("counterarchive_locale", next)
+    document.documentElement.lang = next === "zh" ? "zh-CN" : "en"
+  }
+
+  return (
+    <header className="sticky top-0 z-50 border-b border-violet-500/30 bg-black/95 backdrop-blur">
+      <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 md:px-8 lg:flex-row lg:items-center lg:justify-between">
+        <Link href="/" className="flex items-center gap-3 text-white">
+          <span className="flex h-11 w-11 items-center justify-center border border-violet-400 bg-violet-950/40 text-base font-black">CA</span>
+          <span className="text-xl font-black tracking-tight">COUNTER-ARCHIVE</span>
+        </Link>
+
+        <nav className="flex flex-wrap items-center gap-2 text-base font-bold">
+          {navItems.map((item) => {
+            const active = pathname === item.href
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`rounded-xl px-3 py-2 transition ${active ? "bg-violet-500 text-white" : "text-zinc-300 hover:bg-zinc-900 hover:text-white"}`}
+              >
+                {item[locale]}
+              </Link>
+            )
+          })}
+        </nav>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex rounded-xl border border-zinc-700 bg-zinc-950 p-1 text-sm font-black">
+            <button type="button" onClick={() => updateLocale("en")} className={`rounded-lg px-3 py-2 ${locale === "en" ? "bg-violet-500 text-white" : "text-zinc-300"}`}>
+              EN
+            </button>
+            <button type="button" onClick={() => updateLocale("zh")} className={`rounded-lg px-3 py-2 ${locale === "zh" ? "bg-violet-500 text-white" : "text-zinc-300"}`}>
+              ZH
+            </button>
+          </div>
+          <select
+            value={role}
+            onChange={(event) => {
+              setRole(event.target.value)
+              window.localStorage.setItem("counterarchive_role", event.target.value)
+            }}
+            className="min-h-11 rounded-xl border border-zinc-700 bg-zinc-950 px-3 py-2 text-sm font-bold text-white"
+            aria-label={locale === "zh" ? "角色选择" : "Role selector"}
+          >
+            {roles.map((item) => (
+              <option key={item.id} value={item.id}>
+                {item[locale]}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+    </header>
+  )
+}
+
+export default SiteNav

@@ -1,0 +1,339 @@
+"use client"
+
+import Link from "next/link"
+import { useMemo, useState } from "react"
+import {
+  archiveTaxonomy,
+  blockchainFit,
+  classifyEntryByTaxonomy,
+  mediaSourceTypes,
+  sipocFlow,
+  structuralPremise,
+  type Locale,
+} from "@/lib/archive-taxonomy"
+
+const copy = {
+  en: {
+    eyebrow: "PRODUCT HOME",
+    title: "CounterArchive Home",
+    intro:
+      "Turn woman-harming structures and events that were deleted, softened, or renamed into a counter-narrative arsenal that women creators can preserve, generate from, export, and prove on-chain.",
+    short:
+      "A structured archive and counter-narrative generator for women creators.",
+    submit: "Submit Source",
+    archive: "Browse Archive",
+    generator: "Open Generator",
+    logs: "View Chain Logs",
+    export: "Export JSON",
+    database: "Database Structure",
+    databaseHelper:
+      "CounterArchive begins with classification. Expand a locked category to inspect event keywords. If a submission does not fit, it enters Other as a taxonomy-improvement candidate.",
+    expand: "Expand",
+    collapse: "Collapse",
+    coreQuestion: "Core question",
+    keywords: "Event keywords",
+    sipoc: "SIPOC Operating Flow",
+    sipocHelper:
+      "The system turns source collection into classification, proof metadata, fuzzy browsing, semantic role replacement, and creator-ready outputs.",
+    blockchain: "Why blockchain fits this project",
+    blockchainHelper:
+      "The archive does not need to put raw material on-chain. It needs decentralized, tamper-evident proof that a source package and its derived layers existed in a specific state.",
+    media: "Supported media inputs",
+    mediaHelper:
+      "CounterArchive is not limited to text. The submission model keeps media type, raw material, objective restatement, privacy flags, and derived creative layers separate.",
+    premise: "Root structural principle",
+    status: "MVP truth status",
+    statusText:
+      "Current build uses local mock data, deterministic mock generation, and mock chain logs. Solana DevNet proof is scaffolded but not active unless a real transaction signature appears.",
+    recent: "Recent demo entries",
+    fiction: "Fiction Layer",
+    mock: "Local mock",
+  },
+  zh: {
+    eyebrow: "产品主页",
+    title: "CounterArchive 产品主页",
+    intro:
+      "把被删除、被软化、被改名的害女结构与事件，变成女性创作者可保存、可生成、可导出、可上链证明的反叙事武器库。",
+    short: "面向女性创作者的结构化档案与反叙事生成器。",
+    submit: "提交素材",
+    archive: "浏览档案",
+    generator: "打开生成器",
+    logs: "查看链上日志",
+    export: "导出 JSON",
+    database: "全数据库主体分类",
+    databaseHelper:
+      "CounterArchive 从分类开始。展开锁定大类查看事件关键词。若新提交内容暂时不属于现有分类，则进入「其他」，作为分类系统改进候选。",
+    expand: "展开",
+    collapse: "收起",
+    coreQuestion: "核心判断问题",
+    keywords: "事件关键词",
+    sipoc: "SIPOC 运行流程",
+    sipocHelper:
+      "系统将数据采集上传转化为分类、证明元数据、模糊浏览、语义角色置换与创作者可用输出。",
+    blockchain: "区块链为什么适配本项目",
+    blockchainHelper:
+      "档案不需要把原始素材放上链；它需要去中心化、防篡改地证明某个素材包及其派生层在某个时间以某个状态存在。",
+    media: "支持的媒体输入",
+    mediaHelper:
+      "CounterArchive 不限于文本。提交模型将媒体类型、原始素材、客观复述、隐私标记和派生创作层分开。",
+    premise: "根本结构原则",
+    status: "MVP 真实状态",
+    statusText:
+      "当前版本使用本地模拟数据、确定性模拟生成和模拟链上日志。Solana DevNet 证明层已预留，但除非出现真实交易签名，否则不代表真实上链。",
+    recent: "最近演示条目",
+    fiction: "Fiction Layer",
+    mock: "本地模拟",
+  },
+}
+
+const demoEntries = [
+  {
+    id: "story-001",
+    title: { en: "Algorithm renamed after the meeting", zh: "会议之后被改名的算法" },
+    categoryId: "credit_theft",
+    keywords: ["stolen credit", "renamed value", "female founder erased"],
+  },
+  {
+    id: "story-002",
+    title: { en: "Beauty labor sold as self-discipline", zh: "被包装成自律的服美役" },
+    categoryId: "manufactured_lies",
+    keywords: ["beauty labor", "appearance discipline", "fake protection"],
+  },
+  {
+    id: "story-003",
+    title: { en: "Marriage used as impunity", zh: "被婚姻关系遮蔽的免死金牌" },
+    categoryId: "misogyny_crimes",
+    keywords: ["marital impunity", "domestic violence immunity", "institutional cover-up"],
+  },
+]
+
+function t(locale: Locale) {
+  return copy[locale]
+}
+
+export default function ProductHomePage() {
+  const [locale, setLocale] = useState<Locale>("zh")
+  const [expanded, setExpanded] = useState<string>("misogyny_crimes")
+  const c = t(locale)
+  const rows = useMemo(() => archiveTaxonomy, [])
+
+  return (
+    <main className="min-h-screen bg-black text-zinc-100">
+      <section className="border-b border-violet-500/30 bg-[radial-gradient(circle_at_top_left,rgba(124,58,237,0.24),transparent_36%),#020202]">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 px-5 py-8 md:px-8 md:py-12">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="inline-flex items-center gap-3 rounded-full border border-violet-400/50 bg-violet-950/30 px-4 py-2 text-sm font-bold uppercase tracking-[0.28em] text-violet-200">
+              <span className="h-2 w-2 rounded-full bg-violet-300" />
+              {c.eyebrow}
+            </div>
+            <div className="flex items-center gap-2 rounded-xl border border-zinc-700 bg-zinc-950 p-1 text-base font-bold">
+              <button
+                type="button"
+                onClick={() => setLocale("en")}
+                className={`rounded-lg px-4 py-2 ${locale === "en" ? "bg-violet-500 text-white" : "text-zinc-300 hover:bg-zinc-800"}`}
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                onClick={() => setLocale("zh")}
+                className={`rounded-lg px-4 py-2 ${locale === "zh" ? "bg-violet-500 text-white" : "text-zinc-300 hover:bg-zinc-800"}`}
+              >
+                ZH
+              </button>
+            </div>
+          </div>
+
+          <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+            <div>
+              <h1 className="max-w-5xl text-4xl font-black leading-tight tracking-tight text-white md:text-6xl">
+                {c.title}
+              </h1>
+              <p className="mt-5 max-w-4xl text-xl font-bold leading-relaxed text-zinc-100 md:text-2xl">
+                {c.intro}
+              </p>
+              <p className="mt-4 max-w-3xl border-l-4 border-violet-400 pl-5 text-base leading-8 text-zinc-300 md:text-lg">
+                {c.short}
+              </p>
+            </div>
+            <div className="rounded-3xl border border-violet-500/40 bg-zinc-950/80 p-6 shadow-2xl shadow-violet-950/30">
+              <h2 className="text-2xl font-black text-white">{structuralPremise.title[locale]}</h2>
+              <p className="mt-4 text-base font-medium leading-8 text-zinc-200 md:text-lg">
+                {structuralPremise.body[locale]}
+              </p>
+              <p className="mt-4 rounded-2xl border border-zinc-700 bg-black p-4 text-sm font-semibold leading-7 text-zinc-300 md:text-base">
+                {structuralPremise.note[locale]}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap gap-3">
+            <Link className="min-h-11 rounded-xl bg-white px-5 py-3 text-base font-black text-black hover:bg-violet-100" href="/submit">
+              {c.submit}
+            </Link>
+            <Link className="min-h-11 rounded-xl border border-violet-400 px-5 py-3 text-base font-black text-violet-100 hover:bg-violet-950" href="/archive">
+              {c.archive}
+            </Link>
+            <Link className="min-h-11 rounded-xl border border-violet-400 px-5 py-3 text-base font-black text-violet-100 hover:bg-violet-950" href="/generator">
+              {c.generator}
+            </Link>
+            <Link className="min-h-11 rounded-xl border border-zinc-600 px-5 py-3 text-base font-black text-zinc-100 hover:bg-zinc-900" href="/logs">
+              {c.logs}
+            </Link>
+            <Link className="min-h-11 rounded-xl border border-zinc-600 px-5 py-3 text-base font-black text-zinc-100 hover:bg-zinc-900" href="/export">
+              {c.export}
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 py-10 md:px-8 md:py-14">
+        <div className="mb-7 max-w-4xl">
+          <h2 className="text-3xl font-black text-white md:text-5xl">{c.database}</h2>
+          <p className="mt-4 text-base font-semibold leading-8 text-zinc-300 md:text-lg">{c.databaseHelper}</p>
+        </div>
+
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
+          {rows.map((category) => {
+            const isOpen = expanded === category.id
+            return (
+              <article
+                key={category.id}
+                className={`rounded-3xl border p-5 transition md:p-7 ${
+                  isOpen ? "border-violet-300 bg-violet-950/30 shadow-xl shadow-violet-950/30" : "border-zinc-800 bg-zinc-950 hover:border-violet-500/70"
+                }`}
+              >
+                <div className="flex min-h-[168px] flex-col justify-between gap-5">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <h3 className="text-2xl font-black text-white md:text-3xl">{category.label[locale]}</h3>
+                      {category.badge ? (
+                        <span className="rounded-full border border-amber-300/70 bg-amber-500/10 px-3 py-1 text-sm font-black text-amber-100">
+                          {category.badge[locale]}
+                        </span>
+                      ) : null}
+                    </div>
+                    <p className="mt-4 text-base font-medium leading-8 text-zinc-200">{category.definition[locale]}</p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setExpanded(isOpen ? "" : category.id)}
+                    className="min-h-11 rounded-xl border border-violet-400 px-4 py-3 text-base font-black text-violet-100 hover:bg-violet-900/60"
+                  >
+                    {isOpen ? c.collapse : c.expand}
+                  </button>
+                </div>
+
+                {isOpen ? (
+                  <div className="mt-6 border-t border-violet-400/30 pt-5">
+                    <p className="text-sm font-black uppercase tracking-[0.2em] text-violet-200">{c.coreQuestion}</p>
+                    <p className="mt-2 text-lg font-black leading-8 text-white">{category.coreQuestion[locale]}</p>
+                    {category.emphasis ? <p className="mt-3 text-sm font-bold leading-7 text-zinc-300">{category.emphasis[locale]}</p> : null}
+                    <p className="mt-5 text-sm font-black uppercase tracking-[0.2em] text-violet-200">{c.keywords}</p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {category.keywords.map((keyword) => (
+                        <span key={`${category.id}-${keyword.en}`} className="rounded-full border border-zinc-700 bg-black px-3 py-2 text-sm font-bold leading-5 text-zinc-100">
+                          {keyword[locale]}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ) : null}
+              </article>
+            )
+          })}
+        </div>
+      </section>
+
+      <section className="border-y border-zinc-800 bg-zinc-950/70">
+        <div className="mx-auto max-w-7xl px-5 py-10 md:px-8 md:py-14">
+          <div className="mb-7 max-w-4xl">
+            <h2 className="text-3xl font-black text-white md:text-5xl">{c.sipoc}</h2>
+            <p className="mt-4 text-base font-semibold leading-8 text-zinc-300 md:text-lg">{c.sipocHelper}</p>
+          </div>
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-5">
+            {sipocFlow.map((step, index) => (
+              <div key={step.id} className="relative rounded-3xl border border-zinc-800 bg-black p-5 md:p-6">
+                <div className="mb-4 flex items-center gap-3">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-violet-500 text-lg font-black text-white">{index + 1}</span>
+                  <h3 className="text-xl font-black text-white">{step.title[locale]}</h3>
+                </div>
+                <p className="text-base font-bold leading-7 text-violet-100">{step.subtitle[locale]}</p>
+                <ul className="mt-4 space-y-3 text-sm font-semibold leading-7 text-zinc-300 md:text-base">
+                  {step.bullets.map((bullet) => (
+                    <li key={bullet.en} className="border-l-2 border-violet-400/60 pl-3">
+                      {bullet[locale]}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto grid max-w-7xl gap-6 px-5 py-10 md:px-8 md:py-14 lg:grid-cols-2">
+        <div className="rounded-3xl border border-zinc-800 bg-zinc-950 p-6 md:p-7">
+          <h2 className="text-3xl font-black text-white md:text-4xl">{c.blockchain}</h2>
+          <p className="mt-4 text-base font-semibold leading-8 text-zinc-300 md:text-lg">{c.blockchainHelper}</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {blockchainFit.map((item) => (
+              <div key={item.title.en} className="rounded-2xl border border-violet-500/30 bg-black p-4">
+                <h3 className="text-lg font-black text-violet-100">{item.title[locale]}</h3>
+                <p className="mt-2 text-sm font-semibold leading-7 text-zinc-300 md:text-base">{item.body[locale]}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="rounded-3xl border border-zinc-800 bg-zinc-950 p-6 md:p-7">
+          <h2 className="text-3xl font-black text-white md:text-4xl">{c.media}</h2>
+          <p className="mt-4 text-base font-semibold leading-8 text-zinc-300 md:text-lg">{c.mediaHelper}</p>
+          <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {mediaSourceTypes.map((media) => (
+              <div key={media.id} className="rounded-2xl border border-zinc-800 bg-black p-4">
+                <h3 className="text-lg font-black text-white">{media.label[locale]}</h3>
+                <p className="mt-2 text-sm font-semibold leading-7 text-zinc-300 md:text-base">{media.description[locale]}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 pb-14 md:px-8">
+        <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+          <div className="rounded-3xl border border-zinc-800 bg-zinc-950 p-6 md:p-7">
+            <h2 className="text-3xl font-black text-white md:text-4xl">{c.recent}</h2>
+            <div className="mt-6 grid gap-4">
+              {demoEntries.map((entry) => {
+                const category = classifyEntryByTaxonomy(entry)
+                return (
+                  <article key={entry.id} className="rounded-2xl border border-zinc-800 bg-black p-5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="rounded-full bg-violet-500 px-3 py-1 text-sm font-black text-white">{category.label[locale]}</span>
+                      <span className="rounded-full border border-zinc-700 px-3 py-1 text-sm font-bold text-zinc-300">{c.fiction}</span>
+                      <span className="rounded-full border border-zinc-700 px-3 py-1 text-sm font-bold text-zinc-300">{c.mock}</span>
+                    </div>
+                    <h3 className="mt-4 text-xl font-black text-white md:text-2xl">{entry.title[locale]}</h3>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {entry.keywords.map((keyword) => (
+                        <span key={keyword} className="rounded-full border border-zinc-700 px-3 py-2 text-sm font-bold text-zinc-300">
+                          {keyword}
+                        </span>
+                      ))}
+                    </div>
+                  </article>
+                )
+              })}
+            </div>
+          </div>
+
+          <div className="rounded-3xl border border-amber-300/40 bg-amber-500/10 p-6 md:p-7">
+            <h2 className="text-3xl font-black text-amber-100 md:text-4xl">{c.status}</h2>
+            <p className="mt-4 text-base font-bold leading-8 text-amber-50 md:text-lg">{c.statusText}</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  )
+}

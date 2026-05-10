@@ -1,0 +1,1057 @@
+```txt
+[date unavailable] - User prefers the assistant to infer continuity across fragmented topics and timelines, avoid mixing up individuals, explicitly confirm when ambiguity remains, and help improve the user's prompts and organization. The user may jump between new and prior topics and wants support maintaining continuity.
+
+[date unavailable] - User prefers that once they explicitly agree with a proposed plan or contents, I should treat that as the default baseline going forward unless they later object or want to discuss changes.
+
+[date unavailable] - User prefers practical file-by-file implementation guidance for their EyeChain project.
+
+[date unavailable] - User prefers that when recommending platforms, resources, or tools to share/search, I should prioritize free options or options with a free tier.
+
+[date unavailable] - User wants complete, detailed implementation plans rather than abbreviated guidance.
+
+[date unavailable] - User wants English/Chinese bilingual coverage across the full website content when building CounterArchive.
+
+[date unavailable] - User prefers explicit logic, stance, requirement separation, and professional semantic/tag-system design, especially for Generator functionality.
+
+[date unavailable] - For CounterArchive, treat the user's stated constraints as the baseline: do not simplify logic, merge categories, alter architecture, or degrade UI without permission; follow the user's category definitions and page structure exactly.
+
+[date unavailable] - CounterArchive requires a separate demo landing page and a formal user-facing home page.
+
+[date unavailable] - CounterArchive’s core database categories are locked as: Credit Theft / 男盗女创; Manufactured Lies / 人为规训谎言; Misogyny Crimes / 厌女恶性犯罪; with unmatched submissions routed to Other / 其他.
+
+[date unavailable] - CounterArchive UI must use larger, clearer typography, stronger emphasis, and mobile-responsive layouts.
+
+[date unavailable] - User explicitly corrected the assistant: “不准你越改越差 浪费时间。核心约束前置 请严格逐条按照我的需求落地执行，不得自行简化逻辑、擅自合并分类、私自改动架构、不允许做反向劣化调整；所有设计、分类命名、页面结构、UI 细节必须充分听取我的修改意见，有歧义按我的定义为准，精准细化落地、负责任完成所有改动，严禁越改越差、自作主张篡改业务逻辑。”
+
+[date unavailable] - User corrected that the current homepage is actually a Demo landing page and must be renamed/moved to landing page; a new formal product homepage must be designed as the default user-facing entry page.
+
+[date unavailable] - User wants the formal CounterArchive homepage to be concise, direct, and product-oriented, not a long redundant pitch.
+
+[date unavailable] - User wants the homepage to include a large global database subject classification section, where major classes expand into layers/subclasses/keywords representing individual events.
+
+[date unavailable] - User wants uploaded events that do not fit preset categories to automatically route to “Other / 其他,” and treats this as an important taxonomy-improvement feature.
+
+[date unavailable] - User corrected that “Credit Theft” and “Erased Pioneers” are the same meaning and must not both appear as top-level categories.
+
+[date unavailable] - User locked the first top-level category as: English: Credit Theft; Chinese: 男盗女创. Definition: 不分古今历史、不分价值大小，统一归为此大类，不拆分额外子类，严格按此语义归类，不与其他类目混淆.
+
+[date unavailable] - User locked the second top-level category as: English: Manufactured Lies; Chinese: 人为规训谎言. Definition: 指代违背自然规律、甚至违背人性的后天人类规训与虚假叙事，典型示例：服美役 等同类社会规训洗脑内容.
+
+[date unavailable] - User locked the third and core top-level category as: English: Misogyny Crimes; Chinese: 厌女恶性犯罪. Definition: 专门收录因男性憎恶女性引发的所有恶性犯罪事件，包含 Femicide、家暴被美化、施暴者无罪化、婚姻关系成为施暴者“免死金牌”、形成女性被合法物化奴役的现实问题等。所有此类恶性事件统一归入本大类，也将是数据库主体，不拆分、不合并到其他类目.
+
+[date unavailable] - User wants “Other / 其他” as the fallback category for submissions outside the locked taxonomy.
+
+[date unavailable] - User wants CounterArchive to avoid presenting itself as a victim archive; the stance should emphasize that women are not naturally weak, and that patriarchal/manufactured systems create the lie of female weakness.
+
+[date unavailable] - User wants CounterArchive to be framed as a counter-narrative archive and creative resource library, not a passive suffering archive.
+
+[date unavailable] - User wants all true or false materials in CounterArchive to be marked as fictionalized or treated as fiction-layer structural creative material; the platform is not meant to verify factual truth.
+
+[date unavailable] - User corrected: CounterArchive is not an “already verified fact database”; even real-world-inspired material should be marked as fictional/fictionalized for women creators.
+
+[date unavailable] - User wants CounterArchive to preserve raw source material separately and never modify raw_source_text.
+
+[date unavailable] - User wants derived layers such as objectiveRestatement, fictionalizedPublicCopy, analysis, tags, logs, and generated outputs kept separate from raw source.
+
+[date unavailable] - User wants the project to include timestamps and geographic attributes on submitted text/material.
+
+[date unavailable] - User wants information security, tamper resistance, global preservation, and system logs.
+
+[date unavailable] - User wants output access to allow specific approved/requesting users to search, download, and edit/export in their own chain/workspace.
+
+[date unavailable] - User wants CounterArchive to support shared database, decentralized ideas, risk avoidance, and blockchain hackathon framing.
+
+[date unavailable] - User wants the project positioned for a blockchain hackathon with limited time, roughly two days.
+
+[date unavailable] - User wants CounterArchive to use Solana DevNet + Anchor + Next.js + Tailwind + AI Agent concept as the hackathon MVP stack.
+
+[date unavailable] - User wants the project to include a Solana-ready or Solana DevNet proof layer, but with raw text never placed on-chain; only hashes, CIDs, timestamps, wallet addresses, action metadata, or proof logs should be placed on-chain.
+
+[date unavailable] - User wants the assistant to distinguish clearly between what is real, what is mock, and what remains future Solana work.
+
+[date unavailable] - User wants Local Mock DB Logs and Solana DevNet Proof Logs clearly separated.
+
+[date unavailable] - User wants Chain Logs to be honest: current mock logs are not real chain proof unless a real txSignature/explorer link exists.
+
+[date unavailable] - User wants wallet/account/login roles eventually, but browsing should not require wallet connection in the MVP.
+
+[date unavailable] - User wants account roles/permissions added: public_viewer, wallet_user, creator, member_creator, maintainer, admin.
+
+[date unavailable] - User wants permissions added or displayed: canViewPublic, canViewRaw, canSubmit, canUploadMedia, canGenerate, canExportJson, canRegisterProof, canModerateTags, canManageRoles.
+
+[date unavailable] - User wants a role switcher/mock account panel for MVP demonstration.
+
+[date unavailable] - User wants submit page to support multiple media forms, not only text: text, screenshot, image, PDF, audio, video, link, mixed media.
+
+[date unavailable] - User wants submit page fields including rawSourceText, objectiveRestatement, fictionalizedPublicCopy or derived layer explanation, sourceType selector, sourceUrl, multiple media file input, privacy flags, and visibility controls.
+
+[date unavailable] - User wants privacy flags: containsPII, containsRealFaces, containsGraphicViolence, needsRedaction.
+
+[date unavailable] - User wants visibility options: raw_private, anonymized_public, member_only.
+
+[date unavailable] - User wants a demo submit example based on a Morocco two women travelers case, using objective, non-graphic restatement only, with no added subjective interpretation, no real names, no real faces, no legal truth claims.
+
+[date unavailable] - User provided/approved an objective restatement for the Morocco case: “该素材描述两名年轻女性旅行者在摩洛哥山区露营期间遭遇多人袭击并死亡的事件。原始发布内容提到，事件涉及夜间露营、人数不对等、影像记录、性别化暴力、死亡后尊严剥夺、媒体短暂报道及后续公共记忆消失等要素。该条目在 CounterArchive 中不作为事实认证或法律指控处理，而作为 Fiction Layer 的结构性创作素材，用于分析女性旅行自由、身体主权、镜头权力、证据链控制、社会遗忘和反叙事生成。”
+
+[date unavailable] - User wants Generator to be professional semantics, not a flat tag wall.
+
+[date unavailable] - User asked: “are you capable of professional semantics?” and corrected that previous responses showed “nothing about tags I told you.”
+
+[date unavailable] - User wants Generator to support Simple Mode and Advanced Mode.
+
+[date unavailable] - User wants Generator Simple Mode to include story selection, semantic axis selection, entityA/entityB selection, reversal tests, output medium selection, and generation.
+
+[date unavailable] - User wants Generator Advanced Mode to support multiple axes, swapAB, reverseBodyAccess, reverseEvidenceControl, reverseWhoIsBelieved, reverseArchiveOwnership, and a semantic reasoning matrix.
+
+[date unavailable] - User wants Generator to support relationship axes/categories including gender, race, region, disability, age, religion, workplace hierarchy, family role, host-parasite, biological chain metaphor, camera/evidence, law enforcement, platform/user.
+
+[date unavailable] - User specifically wants tags/axes including 生物链上下游, 普通人/残疾人, 种族, 地域, 宿主/寄生虫, 不同宗教, 年龄, 职场上下级, 性别, 本地人/外来人, 白人/黑人, 健全人/残疾人, 执法者/被执法者, 镜头持有者/被拍摄者, 平台/用户, 男权代理者/生理女.
+
+[date unavailable] - User wants the “针对女性犯罪” judgment mechanism to compare by replacing perpetrator/victim positions with white/black, local/outsider, biological-chain upper/lower positions, able-bodied/disabled, and reversing relationships to test discrimination, abnormal survival behavior, or misogyny.
+
+[date unavailable] - User wants paid/member women creator users to access heavier generation functions including gender/axis replacement, not just literal word swap; labels and axes should be selectable for generation.
+
+[date unavailable] - User wants Generator to output creative material for many media forms: novel outline, crime fiction, video essay, comic storyboard, game questline, interactive fiction, podcast episode, visual art concept, blog essay, legal thriller, institutional horror, black comedy.
+
+[date unavailable] - User wants Generator output fields to include bilingual title, mediumFormat, coreConflict, characterMap, axisAnalysis, extractedResources, camouflageRhetoric, rupturePoint, femaleCounteractionArc, possibleEndings, visualMotifs, safeCreativeNotes.
+
+[date unavailable] - User wants Generator to use deterministic mock generation for MVP and not require external AI API.
+
+[date unavailable] - User wants no real-world harm instructions or operational abuse details generated; outputs should be symbolic, structural, fictional, and media-specific.
+
+[date unavailable] - User wants full-site EN/ZH bilingual coverage, not only nav; all visible website content should be covered.
+
+[date unavailable] - User wants bilingual coverage for navigation, page headings, subtitles, buttons, badges, helper text, placeholders, form labels, role names, permission labels, risk labels, fictionStatus labels, mock vs real explanations, generator axes, entity labels, reversal tests, output fields, logs labels, export labels, manual page, and error/empty states.
+
+[date unavailable] - User wants the site’s visual style to remain dark/cyber archive but made readable.
+
+[date unavailable] - User wants UI typography and readability improved globally: larger text, stronger contrast, bolder headings, larger buttons, larger keyword chips, more padding, better line-height, no tiny unreadable purple body text for important content.
+
+[date unavailable] - User wants mobile responsiveness: cards stack vertically, navigation wraps or collapses gracefully, taxonomy map usable on mobile.
+
+[date unavailable] - User wants Tailwind responsive patterns such as text-base md:text-lg, text-3xl md:text-5xl, text-2xl md:text-3xl, p-5 md:p-7, gap-4 md:gap-6, grid-cols-1 md:grid-cols-2 xl:grid-cols-4, min-h-11 px-5 py-3.
+
+[date unavailable] - User has been building the repo at D:\solidity\counterarchive.
+
+[date unavailable] - User’s GitHub repo is https://github.com/AimerMike/counter-archive.
+
+[date unavailable] - User has been using branch hackathon-mvp-solana-agent and later pushed changes into main.
+
+[date unavailable] - User uses GitHub Desktop, Cursor, VS Code/Cursor, Vercel, v0, PowerShell, GitHub, and browser-based GitHub/Vercel dashboards.
+
+[date unavailable] - User encountered Git push network failures such as “Empty reply from server” and “Recv failure: Connection was reset.”
+
+[date unavailable] - User found GitHub Desktop easier than terminal Git for pushing to GitHub.
+
+[date unavailable] - User encountered Vercel/v0 credit exhaustion and wanted prompt efficiency due to limited free quota.
+
+[date unavailable] - User uses or considered Vercel, v0, Cursor, Claude Code, Trae, Gemini CLI, Codex, GitHub Desktop, VS Code, Solana, Anchor, Next.js, Tailwind, Supabase/Neon/Upstash/Supabase-like integrations, and AI coding agents.
+
+[date unavailable] - User prefers platforms/tools with free quota or free tier.
+
+[date unavailable] - User encountered Cursor free quota exhaustion and requested direct code packages instead of further Cursor prompts.
+
+[date unavailable] - User downloaded/used Cursor but experienced freezing, login/account issues, agent quota limits, disappearing chat panel, and network disconnections.
+
+[date unavailable] - User asked for general troubleshooting procedures for Cursor, VS Code, Next.js dev server, Vercel, GitHub, GitHub Desktop, and network failures.
+
+[date unavailable] - User’s local package manager setup does not have global pnpm reliably available; working command is npx --yes pnpm@9 install / npx --yes pnpm@9 build / npx --yes pnpm@9 dev.
+
+[date unavailable] - User encountered PowerShell EPERM with corepack enable trying to write to C:\Program Files\nodejs\yarn.
+
+[date unavailable] - User encountered Next.js hydration mismatch errors involving extension-injected attributes such as data-new-gr-c-s-check-loaded, data-gr-ext-installed, data-qb-installed, likely from browser extensions like Grammarly/QuillBot/translation/input helpers.
+
+[date unavailable] - User needs to know that Next.js dev server “一动不动” is normal because it keeps running until Ctrl+C.
+
+[date unavailable] - User has a deployed Vercel project at counter-archive.vercel.app and an older v0 project/domain history including v0-counter-archive-landing-page and v0-counter-archive-her.vercel.app.
+
+[date unavailable] - User learned that Vercel import defaults to main branch and branch selection is not on the initial import page; Vercel deployment follows GitHub main/production branch or preview branches.
+
+[date unavailable] - User wants smart contract deployment eventually, but frontend Vercel environment must not contain private keys, seed phrases, wallet secrets, Anchor deploy keypairs, GitHub tokens, or Vercel tokens.
+
+[date unavailable] - User needs to store only public Solana frontend config in Vercel env later: NEXT_PUBLIC_SOLANA_CLUSTER, NEXT_PUBLIC_SOLANA_RPC_URL, NEXT_PUBLIC_COUNTER_ARCHIVE_PROGRAM_ID.
+
+[date unavailable] - User wants Solana program deployment handled separately from Vercel frontend deployment via local/WSL/CI Anchor build/deploy to DevNet, then expose public program ID to frontend.
+
+[date unavailable] - User wants the archive/export flow to produce Creative JSON including selected story, raw/public separation metadata, objectiveRestatement, semantic axes, generator output, risk scores, local mock logs, chain proof status, and export timestamp.
+
+[date unavailable] - User wants README and demo webpage content adjusted to avoid victim framing and emphasize manufactured patriarchal lies and counterattack/counter-narrative.
+
+[date unavailable] - User wants CounterArchive to help women creators across media forms: writing, blog posts, video, painting, games, scripts, interactive media, visual art, essays, podcasts.
+
+[date unavailable] - User wants database maintainers to be “any women” or women maintainers/creators, with member/paid creator functionality.
+
+[date unavailable] - User wants SIPOC/simple programmatic instruction patterns and structured input/output.
+
+[date unavailable] - User wants Archive page to include access/roles, semantic logic rules, chain proof status, raw vs public layers, fictionStatus, riskLevel, tags/semantic axes, and suppression analysis.
+
+[date unavailable] - User wants Logs page to represent local DB activity and future chain activity, with actions like source_created, media_attached, privacy_scan_run, objective_restatement_created, tags_generated, risk_scored, generator_run, json_exported, role_changed, mock_chain_hash_created.
+
+[date unavailable] - User wants semantic rules file or display including FictionLayerRule, RawSourceNeverModifiedRule, PrivacyRedactionRule, NoFactVerificationRule, NoOperationalHarmOutputRule, RoleAccessRule, AxisSwapRule, RiskScoringRule, DuplicateDetectionRule, ChainProofRule.
+
+[date unavailable] - User wants a hackathon product manual, README, GitHub commit plan, repo file structure, Solana program design, Next.js page design, AI Agent bonus design, and executable prompts for Cursor/Claude Code.
+
+[date unavailable] - User previously requested a CounterArchive Hackathon Pack file containing docs, prompts, stubs, Solana Anchor scaffold, and README.
+
+[date unavailable] - User disliked a generated overlay/code package, called it low quality, and requested restore instructions.
+
+[date unavailable] - User expects the assistant to take responsibility for low-quality generated code and not provide excessive branching “if” cases when the user followed the assistant’s previous exact steps.
+
+[date unavailable] - User prefers one exact operational path when the assistant already knows the user followed its immediately previous instructions.
+
+[date unavailable] - User has a strong preference for “complete long fully detailed prompt” and wants all work summarized into a single comprehensive prompt when moving to another service.
+
+[date unavailable] - User wants the assistant to preserve project logic, stance, and terminology verbatim where possible, and to avoid arbitrary euphemistic renaming.
+```
+
+As far as I can access, this is the complete set of stored memory and conversation context available to me here. Dates for saved memories are not exposed to me, so I marked them as `[date unavailable]`. I do not have access to hidden platform metadata, private chain-of-thought, or data outside this conversation/model context.
+
+---
+
+# Detailed description of your current work
+
+You are building **CounterArchive**, a Web3 + AI-agent-style creative archive and generator for women creators. The project is not meant to be a verified crime database, legal accusation database, journalism archive, or victim-support platform. Its core product position is a **Fiction Layer structural archive**: raw user-submitted source material is preserved separately, while public-facing/creative-facing layers are treated as fictionalized structural material for analysis, tagging, searching, remixing, exporting, and creative generation.
+
+The product exists because you want a system that captures woman-harming social structures without presenting women as naturally weak or inherently doomed. Your stance is that many “female weakness” narratives are manufactured by patriarchy, patriarchal proxies, social institutions, and repeated lies. Therefore, CounterArchive should not be a passive suffering archive. It should be a **counter-narrative resource library** and a **creative weapon/toolbox** for women creators working in writing, blogs, videos, games, painting, comics, scripts, visual art, essays, podcasts, interactive fiction, and other media.
+
+The product must support a **demo landing page** and a separate **formal product homepage**. The current homepage was really a hackathon/demo landing page and must be moved or renamed to `/landing`. The actual `/` route should become the real product home that users see first. This formal homepage must be concise, direct, and useful. It should show the whole database structure immediately, not waste space on long pitch copy.
+
+The locked top-level database taxonomy has exactly three main categories plus one fallback category:
+
+1. **Credit Theft / 男盗女创**
+   This category covers all cases where women create, invent, pioneer, labor, take risks, or produce value, but men or patriarchal institutions take the credit, rename the value, erase the origin, absorb the profit, or become the public face. It must not be split into “historical pioneers” versus “modern credit theft.” It must not be duplicated as “Erased Pioneers.” It must not be separated by value size. Everything with this semantic pattern goes here.
+
+2. **Manufactured Lies / 人为规训谎言**
+   This category covers human-made disciplinary lies presented as nature, tradition, morality, beauty, science, protection, or common sense. These are not natural laws; they are manufactured narratives used to discipline women, weaken autonomy, normalize extraction, and redirect responsibility. Examples include beauty labor / 服美役, purity myths, “good woman” scripts, fake protection, pseudo-scientific gender claims, motherhood sacrifice myths, pathologizing female anger, and victim-blaming logic.
+
+3. **Misogyny Crimes / 厌女恶性犯罪**
+   This is the core, main database category. It covers severe crimes/events caused, enabled, hidden, softened, or excused by hatred of women, possession of women, punishment of female freedom, control over female bodies, or denial of female subjectivity. It includes femicide, domestic violence being beautified or excused, intimate partner/marriage impunity, marital captivity, family and institutional cover-up, sexualized violence, procedure used as abuse, body-control by institutions or law enforcement, camera/evidence abuse, posthumous dignity violation, social forgetting, and media disappearance. This must not be renamed to weaker terms like “Misogynistic Violence,” “Woman-Harming Events,” or “Harm Archive.”
+
+4. **Other / 其他**
+   This is the fallback category for submitted events that do not fit the preset taxonomy. It is not a trash bin. It is a taxonomy-improvement candidate zone used to discover emerging patterns, new axes, new event types, and new schema needs.
+
+The homepage should include a large **Database Structure / 全数据库主体分类** module. The module should show large expandable cards for the locked categories. A user can click a top-level category and expand event keywords underneath. Event keywords represent independent event patterns and help users understand what belongs in each category. If a user submits a new event that does not match the preset categories, the classification logic should assign it to **Other / 其他**.
+
+Your UI requirements are strict. The current site is too hard to read: text is too small, important text is weak, purple body text is hard to read, mobile layout can be unclear. The product should keep its dark cyber-archive visual style but improve readability with larger base text, bold section headings, stronger contrast, larger buttons, readable keyword chips, more padding, better spacing, and responsive mobile layouts.
+
+The tech direction is a hackathon MVP using:
+
+* **Next.js** for frontend and app routing.
+* **Tailwind CSS** for UI.
+* **Solana DevNet** as the future proof layer.
+* **Anchor** for the Solana program scaffold.
+* **AI Agent concept** for analysis/generation, but deterministic mock generation in the MVP.
+* **GitHub repo** at `AimerMike/counter-archive`.
+* **Vercel** for deployment.
+* **GitHub Desktop / Git / PowerShell / Cursor / VS Code** for development.
+
+The Solana part must be honest: the frontend must not claim real on-chain proof unless there is a real transaction signature. Current chain logs are local mock logs. Real Solana DevNet proof would require wallet connection, deployed Anchor program, program ID, transaction signature, and Solana Explorer link. Raw text must never be placed on-chain. Only hashes, CIDs, wallet addresses, timestamps, and action metadata should go to the proof layer. Vercel environment variables must never include private keys, seed phrases, wallet secrets, Anchor deploy keypairs, GitHub tokens, or Vercel tokens. Later, only public config belongs in frontend env, such as `NEXT_PUBLIC_SOLANA_CLUSTER`, `NEXT_PUBLIC_SOLANA_RPC_URL`, and `NEXT_PUBLIC_COUNTER_ARCHIVE_PROGRAM_ID`.
+
+The Submit page must support more than text. It should support text, screenshots, images, PDF, audio, video, links, and mixed source packages. It should separate `rawSourceText`, `objectiveRestatement`, and `fictionalizedPublicCopy`. It should include `sourceType`, `sourceUrl`, `mediaFiles`, privacy flags, and visibility settings. Raw source is never modified, sanitized, overwritten, or rewritten. Any analysis or public copy is a separate derived layer.
+
+The Archive page should be role-aware and show the semantic structure of entries. It should display category, keywords, fiction status, risk level, taxonomy status, raw/public separation, chain proof status, and access hints. It should not claim verified facts.
+
+The Generator is one of the most important parts. It must be a professional semantic axis-based generator, not a flat tag wall. It needs Simple Mode and Advanced Mode. It should support axes such as gender, race, region, disability, age, religion, workplace hierarchy, family role, host-parasite, biological-chain metaphor, camera/evidence, law enforcement, and platform/user. Each axis has entities, reversal tests, and creative-use semantics. The Generator should let the user choose a story, choose axes, choose entity A and entity B, choose reversal tests, choose output medium, and generate bilingual creative outputs. It should support output fields like title, mediumFormat, coreConflict, characterMap, axisAnalysis, extractedResources, camouflageRhetoric, rupturePoint, femaleCounteractionArc, possibleEndings, visualMotifs, and safeCreativeNotes. It should not call external AI APIs in the MVP.
+
+The Logs page should distinguish **Local Mock DB Logs** from **Solana DevNet Proof Logs**. Local logs can show actions such as source_created, media_attached, privacy_scan_run, objective_restatement_created, tags_generated, risk_scored, generator_run, json_exported, role_changed, and mock_chain_hash_created. Solana logs should remain “not connected” unless real transactions exist.
+
+The Export page should generate a Creative JSON package including selected story, raw/public separation metadata, objective restatement, semantic axes, generated output, risk scores, local mock logs, chain proof status, and export timestamp. It must not claim real on-chain export unless there is a real txSignature.
+
+You have been dealing with practical development issues: Cursor quota exhausted, v0 credits exhausted, Git push network failures, Vercel branch/default main confusion, GitHub Desktop workflows, Next.js hydration mismatch caused likely by browser extensions, PowerShell command issues, global pnpm not available, Corepack EPERM, and Vercel deployment setup. Your working package command is generally `npx --yes pnpm@9 build` and `npx --yes pnpm@9 dev`.
+
+---
+
+# Complete single detailed prompt for another AI/service
+
+```txt
+You are taking over development of my project CounterArchive. Read this carefully and follow it exactly.
+
+CORE WORKFLOW REQUIREMENT:
+Do not simplify my logic.
+Do not merge categories unless I explicitly say so.
+Do not rename categories unless I explicitly say so.
+Do not split categories against my definitions.
+Do not change architecture without permission.
+Do not degrade UI.
+Do not soften the product stance.
+Do not turn this into a fact-verification database.
+Do not turn this into a victim archive.
+Do not claim real Solana proof unless a real txSignature exists.
+Do not remove existing working routes.
+Do not rebuild from scratch.
+Do not overwrite working files blindly.
+If something is ambiguous, follow my definitions and ask only if absolutely necessary.
+If you generate code, make it production-clean, readable, mobile responsive, and compatible with the existing Next.js repo.
+If you need to change existing files, list changed files clearly.
+Before saying something is complete, verify actual files and build status.
+
+PROJECT NAME:
+CounterArchive
+
+CORE PRODUCT POSITIONING:
+CounterArchive is a structured archive and counter-narrative generator for women creators. It is a Fiction Layer structural archive, not a verified fact database, not a journalism archive, not a legal accusation database, not a victim-support platform, and not a passive suffering archive.
+
+CounterArchive preserves raw source material separately and creates derived layers for structure, objective restatement, fictionalized public copy, semantic tagging, risk scoring, logs, chain-proof metadata, and creative generation. All submitted real-world-inspired or fictional materials should be treated as Fiction Layer / fictionalized structural material unless explicitly stated otherwise. The product helps women creators transform woman-harming structures into searchable, remixable, exportable, and eventually tamper-evident creative material.
+
+The tone must not imply women are naturally weak, doomed, stupid, or inherently victimized. The stance is that many narratives of female weakness are manufactured by patriarchal systems, social institutions, and repeated lies. CounterArchive should expose, classify, preserve, and creatively reverse those structures.
+
+TECH STACK / MVP STACK:
+- Next.js app router
+- Tailwind CSS
+- Solana DevNet future proof layer
+- Anchor program scaffold
+- Deterministic mock AI Agent pipeline for MVP
+- Vercel deployment
+- GitHub repo: AimerMike/counter-archive
+- Local project path: D:\solidity\counterarchive
+- Use npx pnpm because global pnpm may not exist:
+  npx --yes pnpm@9 install
+  npx --yes pnpm@9 build
+  npx --yes pnpm@9 dev
+
+IMPORTANT SECURITY:
+Never put private keys in the frontend or Vercel env.
+Never put seed phrases, wallet secrets, Anchor deploy keypairs, GitHub tokens, Vercel tokens, or private key JSON in the repo or Vercel env.
+Solana program deployment is separate from frontend deployment.
+Only public frontend config may later be used:
+NEXT_PUBLIC_SOLANA_CLUSTER=devnet
+NEXT_PUBLIC_SOLANA_RPC_URL=https://api.devnet.solana.com
+NEXT_PUBLIC_COUNTER_ARCHIVE_PROGRAM_ID=<public program id after deploy>
+
+SOLANA / WEB3 CLARITY:
+Current MVP can use local mock data and local mock logs.
+Do not claim real on-chain proof unless a real wallet transaction exists.
+Real Solana DevNet proof requires:
+- deployed Anchor program
+- program ID
+- wallet connection
+- transaction signature
+- Solana Explorer link
+- proof account or action metadata
+Raw text must never be placed on-chain.
+Only hashes, CIDs, timestamps, wallet addresses, and action metadata should be stored in the proof layer.
+
+PAGE ARCHITECTURE:
+The current homepage is actually a demo landing page. It must become /landing.
+A new formal product homepage must be created at /.
+
+1. /landing
+Name:
+EN: CounterArchive Landing Page
+ZH: CounterArchive 演示落地页
+
+Purpose:
+- public demo landing page for hackathon judges, teammates, and visitors
+- explain CounterArchive quickly
+- show product positioning
+- show Web3 / AI Agent / Fiction Layer value
+- CTA into product home, submit, generator, logs, export
+
+It is not the main user product interface.
+
+2. /
+Name:
+EN: CounterArchive Home
+ZH: CounterArchive 产品主页
+
+Purpose:
+- formal user-facing product home
+- first page users open
+- concise and direct
+- not a long pitch page
+- show database structure immediately
+- show major categories
+- allow category expansion
+- show event keywords
+- show recent demo entries
+- show mock vs real status
+- guide user to Submit / Archive / Generator / Logs / Export
+
+Homepage hero:
+EN title:
+CounterArchive Home
+
+ZH title:
+CounterArchive 产品主页
+
+EN subtitle:
+A structured archive and counter-narrative generator for women creators.
+
+ZH subtitle:
+面向女性创作者的结构化档案与反叙事生成器。
+
+Primary actions:
+Submit Source / 提交素材
+Browse Archive / 浏览档案
+Open Generator / 打开生成器
+View Chain Logs / 查看链上日志
+Export JSON / 导出 JSON
+
+DATABASE STRUCTURE MODULE:
+Homepage must include a large module:
+
+EN heading:
+Database Structure
+
+ZH heading:
+全数据库主体分类
+
+EN helper:
+Browse the archive through major structural categories. Expand a category to inspect event keywords and related entries. If a new submission does not fit the current taxonomy, it is routed to Other for later review and system improvement.
+
+ZH helper:
+通过主体大类浏览数据库。点击大类展开事件关键词与相关条目。上传者新增事件若不属于现有预设分类，自动归入「其他」，作为后续分类系统优化依据。
+
+UI:
+- large expandable category cards
+- exactly four top-level categories
+- clicking a category expands keywords
+- keywords represent event patterns / independent event keywords
+- Other must show Taxonomy Candidate / 分类改进候选
+- mobile responsive
+- readable typography
+- strong contrast
+
+LOCKED TOP-LEVEL TAXONOMY:
+There must be exactly four top-level categories.
+
+CATEGORY 1:
+id: credit_theft
+EN: Credit Theft
+ZH: 男盗女创
+
+Definition:
+不分古今历史、不分价值大小，女性创造、开路、劳动、发明、承担风险、生产价值，但成果、署名、历史位置、收益或认可被男性或父权机构盗取、占有、改名、抹除，统一归为此大类。
+
+Important:
+- Do not create a separate Erased Pioneers top-level category.
+- Credit Theft and Erased Pioneers are the same semantic family and must not both appear as top-level categories.
+- Do not split historical and modern cases.
+- Do not split by value size.
+- Do not mix with Manufactured Lies.
+- Do not mix with Misogyny Crimes.
+- Do not rename this category.
+
+Display event keywords:
+ZH:
+成果盗用
+女冠男戴
+男性代言女性成果
+女性创始人被抹除
+算法/论文/作品被盗
+女性先行者被封杀
+女性无偿劳动被吸收
+创业苦力
+照护劳动被无偿占用
+历史署名消失
+价值被改名
+
+EN:
+stolen credit
+male appropriation of female work
+female founder erased
+women pioneers suppressed
+algorithm stolen
+paper stolen
+unpaid female labor
+care labor extraction
+startup labor exploitation
+renamed value
+erased origin
+male spokesperson for female work
+
+CATEGORY 2:
+id: manufactured_lies
+EN: Manufactured Lies
+ZH: 人为规训谎言
+
+Definition:
+指违背自然规律、甚至违背人性的后天人类规训与虚假叙事。它们被包装成自然、传统、道德、美、科学、保护或常识，实际用于规训女性、削弱主体性、转移责任、制造服从。
+
+Examples:
+服美役
+贞洁神话
+好女人规训
+母职牺牲神话
+女性天生适合照护
+女性愤怒病理化
+受害者有罪化
+浪漫化控制
+伪保护话术
+伪科学性别论
+传统压迫伪装
+外貌羞辱
+年龄羞辱
+身材羞辱
+
+EN keywords:
+beauty labor
+purity myth
+good woman myth
+maternal sacrifice myth
+women are natural caregivers
+pathologized female anger
+victim blaming
+romanticized control
+fake protection
+pseudo-scientific gender claims
+tradition as control
+appearance discipline
+age shaming
+body shaming
+
+CATEGORY 3:
+id: misogyny_crimes
+EN: Misogyny Crimes
+ZH: 厌女恶性犯罪
+
+Definition:
+专门收录因男性憎恶女性、占有女性、惩罚女性自由、控制女性身体、剥夺女性主体性而引发、纵容、遮蔽、降级处理的所有恶性犯罪事件。
+
+This is the main core category of the database.
+
+Includes:
+Femicide / 杀害女性
+家暴被美化
+施暴者无罪化
+婚姻关系成为施暴者免死金牌
+亲密关系犯罪被降级处理
+婚姻奴役
+家庭遮蔽
+制度遮蔽
+执法/程序名义下的身体侵犯
+性别化暴力
+女性旅行自由被惩罚
+镜头作为武器
+死后尊严剥夺
+社会遗忘
+媒体短暂报道后消失
+
+Important:
+- Do not rename this to Misogynistic Violence.
+- Do not rename it to Woman-Harming Events.
+- Do not weaken it into Harm Archive.
+- Do not merge it with Manufactured Lies.
+- Do not merge it with Credit Theft.
+- Do not split it into unrelated top-level categories.
+- It is the core/main database category.
+
+Display event keywords:
+ZH:
+杀害女性
+厌女恶性犯罪
+家暴无罪化
+婚姻免死金牌
+亲密关系豁免
+婚姻奴役
+家庭遮蔽
+制度遮蔽
+性别化暴力
+程序化侵犯
+镜头作为武器
+死后尊严剥夺
+社会遗忘
+媒体消失
+女性旅行自由被惩罚
+
+EN:
+femicide
+misogyny crime
+domestic violence immunity
+marital impunity
+intimate partner impunity
+marital captivity
+family cover-up
+institutional cover-up
+sexualized violence
+procedure as abuse
+camera as weapon
+posthumous dignity violation
+social forgetting
+media disappearance
+female travel freedom punished
+
+CATEGORY 4:
+id: other
+EN: Other
+ZH: 其他
+
+Definition:
+上传者新增事件若暂时不属于现有三大预设分类，自动归入「其他」。这不是垃圾桶，而是分类系统改进候选区，用于发现新兴结构、新标签、新关系轴。
+
+Display badge:
+EN: Taxonomy Candidate
+ZH: 分类改进候选
+
+Display event keywords:
+ZH:
+未分类
+待维护者审核
+新兴结构
+用户新增轴线
+分类候选
+需要扩展规则
+
+EN:
+uncategorized
+needs maintainer review
+emerging pattern
+user-submitted axis
+taxonomy candidate
+rule expansion needed
+
+IMPLEMENTATION FILE:
+Create or update:
+lib/archive-taxonomy.ts
+
+It must export:
+archiveTaxonomy
+classifyEntryByTaxonomy
+getTaxonomyCategoryById
+
+Suggested type shape:
+ArchiveTaxonomyCategory {
+  id: string
+  label: { en: string; zh: string }
+  definition: { en: string; zh: string }
+  keywords: Array<{ en: string; zh: string }>
+  badge?: { en: string; zh: string }
+}
+
+classifyEntryByTaxonomy:
+- If entry.categoryId matches one of the four top-level categories, return that category.
+- If missing or unknown, return Other / 其他.
+- Do not call external AI API.
+- This is deterministic mock logic for the MVP.
+
+SUBMIT PAGE REQUIREMENTS:
+Submit must not be text-only.
+Support:
+- sourceType selector:
+  text, screenshot, image, pdf, audio, video, link, mixed
+- mediaFiles multiple file input
+- sourceUrl input
+- rawSourceText textarea
+- objectiveRestatement textarea
+- fictionalizedPublicCopy field or derived layer explanation
+- privacy flags:
+  containsPII
+  containsRealFaces
+  containsGraphicViolence
+  needsRedaction
+- visibility selector:
+  raw_private
+  anonymized_public
+  member_only
+
+Raw source rule:
+rawSourceText is never modified, sanitized, overwritten, or rewritten.
+Objective restatement and fictionalized public copy are derived layers.
+
+Morocco demo objective restatement:
+ZH:
+该素材描述两名年轻女性旅行者在摩洛哥山区露营期间遭遇多人袭击并死亡的事件。原始发布内容提到，事件涉及夜间露营、人数不对等、影像记录、性别化暴力、死亡后尊严剥夺、媒体短暂报道及后续公共记忆消失等要素。该条目在 CounterArchive 中不作为事实认证或法律指控处理，而作为 Fiction Layer 的结构性创作素材，用于分析女性旅行自由、身体主权、镜头权力、证据链控制、社会遗忘和反叙事生成。
+
+EN:
+This material describes an incident in which two young women travelers were attacked and killed while camping in a mountainous area of Morocco. The original post mentions night camping, numerical power imbalance, image recording, gendered violence, posthumous dignity violation, brief media coverage, and later disappearance from public memory. In CounterArchive, this entry is not treated as factual verification or a legal accusation, but as Fiction Layer structural material for analyzing female travel freedom, bodily autonomy, camera power, evidence-chain control, social forgetting, and counter-narrative generation.
+
+Do not add graphic details.
+Do not use real names.
+Do not display real faces.
+Do not make legal truth claims.
+
+ARCHIVE PAGE REQUIREMENTS:
+Archive must show:
+- category
+- event keywords
+- fictionStatus
+- riskLevel
+- taxonomyStatus
+- raw/public separation
+- access/role hints
+- chain proof status
+- semantic axes if available
+- suppression analysis if available
+Do not present entries as verified facts.
+
+ACCOUNT / ROLE REQUIREMENTS:
+MVP should include mock roles and permissions even without real login.
+
+Roles:
+public_viewer
+wallet_user
+creator
+member_creator
+maintainer
+admin
+
+Permissions:
+canViewPublic
+canViewRaw
+canSubmit
+canUploadMedia
+canGenerate
+canExportJson
+canRegisterProof
+canModerateTags
+canManageRoles
+
+Wallet is not required for browsing.
+Wallet/proof features should be marked future/scaffolded unless real.
+
+GENERATOR REQUIREMENTS:
+Generator must be a professional semantic axis-based generator, not a flat tag wall.
+
+Modes:
+Simple Mode
+Advanced Mode
+
+Simple Mode:
+- choose story
+- choose semantic axis
+- choose entityA
+- choose entityB
+- choose reversal tests
+- choose output medium
+- generate
+
+Advanced Mode:
+- allow multiple axes
+- allow multiple reversal tests
+- allow swapAB
+- allow reverseBodyAccess
+- allow reverseEvidenceControl
+- allow reverseWhoIsBelieved
+- allow reverseArchiveOwnership
+- show semantic reasoning matrix
+
+Required axis groups:
+1. gender / 性别轴
+Entities:
+male / 男性
+female / 女性
+biological_female / 生理女
+patriarchal_proxy / 男权代理者
+male_institution / 男性机构
+male_gaze / 男性凝视
+
+2. race / 种族轴
+Entities:
+white / 白人
+black / 黑人
+asian / 亚洲人
+indigenous / 原住民
+racial_majority / 种族多数者
+racial_minority / 种族少数者
+
+3. region / 地域轴
+Entities:
+local / 本地人
+outsider / 外来人
+traveler / 旅行者
+migrant / 移民
+border_subject / 边境人
+urban / 都市人
+rural / 乡村人
+
+4. disability / 身体能力轴
+Entities:
+able_bodied / 健全人
+disabled / 残疾人
+patient / 病人
+care_dependent / 照护依赖者
+medical_authority / 医疗权威
+
+5. age / 年龄轴
+Entities:
+minor / 未成年人
+young_woman / 年轻女性
+adult / 成年人
+elder / 老年人
+authority_adult / 权威成年人
+
+6. religion / 宗教轴
+Entities:
+religious_authority / 宗教权威
+believer / 信徒
+non_believer / 非信徒
+religious_majority / 宗教多数者
+religious_minority / 宗教少数者
+woman_under_religious_rule / 被宗教规训的女性
+
+Important:
+Religion axis analyzes religious authority or language as a control structure.
+It must not become broad hatred against all believers or all members of any religion.
+
+7. workplace_hierarchy / 职场上下级轴
+Entities:
+boss / 老板
+manager / 管理者
+employee / 员工
+female_founder / 女性创始人
+male_founder / 男性创始人
+free_laborer / 免费劳动力
+credit_taker / 成果占有者
+
+8. family_role / 家庭角色轴
+Entities:
+father / 父亲
+mother / 母亲
+daughter / 女儿
+son / 儿子
+wife / 妻子
+husband / 丈夫
+boy_mom / 男宝妈
+caregiver / 照护者
+
+9. host_parasite / 宿主-寄生结构轴
+Entities:
+host / 宿主
+parasite_structure / 寄生结构
+extractor / 吸取者
+renamer / 改名者
+value_producer / 价值生产者
+proxy_host / 代理化宿主
+
+Important:
+Host-parasite is an institutional metaphor for value extraction, renaming, proxy formation, and host resource capture.
+Do not present it as a biological claim against real human groups.
+
+10. biological_chain_metaphor / 生物链隐喻轴
+Entities:
+predator / 捕食者
+prey / 猎物
+scavenger / 食腐者
+camouflage_actor / 拟态者
+swarm / 群体性围猎者
+ecosystem / 生态系统
+
+Important:
+This is a creative metaphor axis for fiction, horror, game systems, and visual motifs.
+Do not use it to dehumanize real protected groups.
+
+11. camera_evidence / 镜头与证据链轴
+Entities:
+camera_holder / 镜头持有者
+recorded_subject / 被拍摄者
+archive_owner / 档案所有者
+viewer / 观看者
+evidence_controller / 证据控制者
+deleted_subject / 被删除者
+
+12. law_enforcement / 执法权力轴
+Entities:
+law_enforcer / 执法者
+inspected_body / 被检查身体
+detained_person / 被拘押者
+procedure_owner / 程序所有者
+evidence_holder / 证据持有者
+
+13. platform_user / 平台与用户轴
+Entities:
+platform / 平台
+user / 用户
+moderator / 审核者
+deleted_speaker / 被删除发声者
+rage_trigger_event / 怒气触发事件
+visibility_algorithm / 可见性算法
+
+Required reversal tests:
+swap_entities / 互换双方
+reverse_body_access / 反转身体接触权
+reverse_evidence_control / 反转证据控制
+reverse_who_is_believed / 反转谁被相信
+reverse_shame / 反转羞耻归属
+reverse_legality / 反转合法性话术
+reverse_archive_ownership / 反转档案所有权
+reverse_social_sympathy / 反转社会同情
+reverse_searchability / 反转可搜索性
+reverse_memory_erasure / 反转记忆抹除
+reverse_credit / 反转成果归属
+reverse_care_labor / 反转照护劳动
+reverse_proxy_formation / 反转代理化
+
+Output media:
+novel_outline / 小说大纲
+crime_fiction / 犯罪小说
+video_essay / 视频脚本
+comic_storyboard / 漫画分镜
+game_questline / 游戏任务线
+interactive_fiction / 互动小说
+podcast_episode / 播客大纲
+visual_art_concept / 视觉艺术概念
+blog_essay / 博客文章
+legal_thriller / 法律惊悚
+institutional_horror / 制度恐怖
+black_comedy / 黑色喜剧
+
+Generator output must be bilingual and include:
+title
+mediumFormat
+coreConflict
+characterMap
+axisAnalysis
+extractedResources
+camouflageRhetoric
+rupturePoint
+femaleCounteractionArc
+possibleEndings
+visualMotifs
+safeCreativeNotes
+
+No external AI API for MVP.
+Use deterministic mock generation.
+No real-world harm instructions.
+No operational abuse details.
+Generated output must be symbolic, structural, fictional, and media-specific.
+
+LOGS PAGE REQUIREMENTS:
+Logs must clearly separate:
+- Local Mock DB Logs
+- Solana DevNet Proof Logs
+
+Current MVP:
+Local Mock DB Logs = active
+Solana DevNet Proof Logs = not connected unless real txSignature exists
+
+Local actions:
+source_created
+media_attached
+privacy_scan_run
+objective_restatement_created
+tags_generated
+risk_scored
+generator_run
+json_exported
+role_changed
+mock_chain_hash_created
+
+Each log:
+logId
+storyId
+action
+actorRole
+contentHash
+previousHash
+timestamp
+metadata
+storageLayer
+
+EXPORT PAGE REQUIREMENTS:
+Export Creative JSON should include:
+- selected story
+- raw/public separation metadata
+- objectiveRestatement
+- semantic axes
+- generator output
+- risk scores
+- local mock logs
+- chain proof status
+- export timestamp
+
+Do not claim real on-chain export unless txSignature exists.
+
+FULL BILINGUAL REQUIREMENT:
+EN/ZH language toggle must cover all visible content, not just navigation.
+
+Translate:
+- nav labels
+- homepage hero
+- landing page hero
+- page headings
+- subtitles
+- buttons
+- badges
+- helper text
+- placeholders
+- form labels
+- archive cards
+- story detail labels
+- generator axes
+- entity names
+- reversal tests
+- output fields
+- role names
+- permission labels
+- risk labels
+- fictionStatus labels
+- mock vs real explanations
+- logs labels
+- export labels
+- manual/docs if visible
+- error and empty states
+
+UI / READABILITY REQUIREMENTS:
+Keep dark cyber archive style but improve readability.
+
+Required:
+- bigger base text
+- stronger contrast
+- bolder headings
+- larger buttons
+- larger keyword chips
+- more card padding
+- mobile responsive grid
+- no tiny unreadable purple body text for important content
+- line-height comfortable for Chinese and English
+
+Tailwind patterns:
+text-base md:text-lg
+text-3xl md:text-5xl
+text-2xl md:text-3xl
+font-bold
+p-5 md:p-7
+gap-4 md:gap-6
+grid-cols-1 md:grid-cols-2 xl:grid-cols-4
+min-h-11 px-5 py-3
+
+DEV / TROUBLESHOOTING:
+If Next.js dev server appears stuck, it may simply be running. Stop with Ctrl+C.
+Hydration mismatch may be caused by browser extensions injecting attributes like:
+data-new-gr-c-s-check-loaded
+data-gr-ext-installed
+data-qb-installed
+
+Check app/layout.tsx:
+- suppressHydrationWarning must be camelCase.
+- Add to <html> and possibly <body> if necessary.
+- Move browser-only reads like window/localStorage/navigator into useEffect.
+- Avoid Date.now(), Math.random(), locale date formatting, random default IDs during server render.
+
+BUILD:
+Use:
+npx --yes pnpm@9 build
+
+Then:
+npx --yes pnpm@9 dev
+
+Verify:
+/
+ /landing
+ /submit
+ /archive
+ /story/[id]
+ /generator
+ /logs
+ /export
+
+FINAL RESPONSE REQUIREMENT:
+After editing, report:
+1. Changed files
+2. Whether / is product home
+3. Whether /landing is demo landing page
+4. Exact top-level categories implemented
+5. Confirm no Erased Pioneers duplicate
+6. Confirm Other fallback rule
+7. Confirm full-site bilingual coverage status
+8. Confirm Generator semantic axis status
+9. Confirm Submit media support status
+10. Confirm Logs mock/real separation
+11. Confirm what is real now
+12. Confirm what is mock now
+13. Confirm what remains future Solana work
+14. Build status
+15. Local route check status
+
+Do not say done unless verified.
+```
